@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click The Button</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <p class="score">Score: 0</p>
+    <input id="first" type="radio" name="timer" value="10" checked>
+    <label for="first">15 sec</label>
+    <input id="second" type="radio" name="timer" value="30">
+    <label for="second">30 sec</label>
+    <input id="third" type="radio" name="timer" value="60">
+    <label for="third">1 min</label>
+    <p id="timerP"></p>
+
+    <button class="btn" id="gameBtn"></button>
+   
+
+    <div id="endGame">
+        <h1>Game Over</h1>
+        <p>Final Score: <span id="finalScore"></span></p>
+        <button id="restartBtn">Restart</button>
+    </div>
+    <!-- <button class="btn"></button>
+    <button class="btn"></button> -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>

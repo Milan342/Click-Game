@@ -1,0 +1,53 @@
+body {
+    background-color: #2e2e2e;
+    color: #e0e0e0;
+}
+
+#gameBtn {
+    position: absolute;
+    top: 150px;
+    left: 100px;
+    background-color: #258558;
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+#gameBtn:hover {
+    background-color: #28a745;
+}
+#endGame{
+    background-color:rgba(0,0,0,0.8) ;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    color: white;
+    display: none;
+    align-items: center;
+    /* display: flex; */
+    justify-content: center;
+    flex-direction: column;
+    font-size: 2rem;
+
+
+}
+
+#endGame #restartBtn{
+cursor: pointer;
+}
+#gameOverlay{
+    background-color: #2e2e2e;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+
+
+}
